@@ -4,7 +4,7 @@ param(
 )
 
 # default script values
-$rgName = "mate-resources"
+$rgName = "mate-rg"
 $containerName = "task-artifacts"
 $resourcesTemplateName = "exported-template.json"
 $taskName = "task1"
